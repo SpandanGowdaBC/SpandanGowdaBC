@@ -57,3 +57,30 @@ LLM API gateway focused on security and multi-tenant observability. Implements P
 Event-driven ingestion service featuring Kafka consumers, tenant-specific processing strategies, thread-safe event buffering, and native ClickHouse batch writes. Includes automated tests and an in-memory micro-benchmark for the processing pipeline.
 
 ➡️ [View Kinetix Ingest](https://github.com/SpandanGowdaBC/Kinetix-Ingest)
+
+---
+
+### 🧠 SynapseMesh — Multi-Agent Orchestration & Graph Memory
+**Python • FastAPI • Neo4j • Redis • OpenAI**
+
+Backend system exploring autonomous multi-agent task orchestration with Planner, Executor, and Evaluator agents backed by Neo4j graph memory and Redis.
+
+➡️ [View SynapseMesh](https://github.com/SpandanGowdaBC/synapsemesh)
+
+---
+
+### 🔌 MCP Vector Search Server
+**Python • MCP • OpenAI Vector Stores • FastMCP**
+
+MCP server exposing vector search and document retrieval capabilities through tools for searching, fetching, listing, uploading, and managing knowledge resources.
+
+➡️ [View MCP Server](https://github.com/SpandanGowdaBC/MCP_Server_ChatGpt)
+
+---
+
+### 💬 Real-Time Chat Application
+**Python • Django • Django Channels • WebSockets • JavaScript**
+
+Real-time messaging application with public rooms, private conversations, presence tracking, typing indicators, read receipts, persistent message history, and media sharing.
+
+➡️ [View Real-Time Chat Application](https://github.com/SpandanGowdaBC/Real_Time_Chat_Application)
