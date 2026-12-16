@@ -14,3 +14,18 @@ Currently focused on:
 - 🧪 Testing, Docker, CI/CD and production engineering practices
 
 📍 Bengaluru, India
+
+
+## 🛠️ Technical Stack
+
+**Languages:** Python, Java, SQL, JavaScript
+
+**Backend:** FastAPI, Django, Spring Boot, REST APIs, Microservices
+
+**Databases & Data:** PostgreSQL, ClickHouse, Neo4j, SQLite, MySQL
+
+**Distributed Systems:** Apache Kafka, Redis, WebSockets
+
+**AI Engineering:** RAG, LLM Integrations, MCP, Vector Search
+
+**Engineering & DevOps:** Docker, Git, GitHub Actions, Maven, Pytest, JUnit
