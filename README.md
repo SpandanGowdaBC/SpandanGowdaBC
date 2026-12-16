@@ -84,3 +84,15 @@ MCP server exposing vector search and document retrieval capabilities through to
 Real-time messaging application with public rooms, private conversations, presence tracking, typing indicators, read receipts, persistent message history, and media sharing.
 
 ➡️ [View Real-Time Chat Application](https://github.com/SpandanGowdaBC/Real_Time_Chat_Application)
+
+
+## 💼 Experience
+
+### Software Engineer Intern — QuilrAI Pvt Ltd
+**Feb 2026 – Aug 2026 | Bengaluru, India**
+
+- Built backend components using **Java, Spring Boot, Python, Kafka, PostgreSQL, and ClickHouse**.
+- Developed native ClickHouse query execution for tenant-isolated data workflows.
+- Extended an event-ingestion pipeline with Kafka-based processing and tenant-specific strategies.
+- Developed Python integrations for Google, Okta, ChatGPT, and Microsoft Fabric.
+- Worked on API debugging, testing, security remediation, Docker-based development, and production support.
