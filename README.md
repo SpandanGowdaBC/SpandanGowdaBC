@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Spandan Gowda B C 👋
 
-<!--
-**SpandanGowdaBC/SpandanGowdaBC** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Software Engineer | Python Backend | Java & Spring Boot
 
-Here are some ideas to get you started:
+MCA graduate and Software Engineer with hands-on experience building backend systems, event-driven services, and AI-powered applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I primarily work with **Python**, while also building backend systems with **Java & Spring Boot**.
+
+Currently focused on:
+- 🐍 Python Backend Engineering — FastAPI, Django
+- ⚙️ Backend & Distributed Systems — Kafka, Redis, PostgreSQL, ClickHouse
+- ☕ Java Backend — Spring Boot
+- 🤖 AI Engineering — RAG, LLM integrations, MCP, vector search
+- 🧪 Testing, Docker, CI/CD and production engineering practices
+
+📍 Bengaluru, India
