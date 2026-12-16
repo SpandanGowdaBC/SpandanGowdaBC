@@ -96,3 +96,22 @@ Real-time messaging application with public rooms, private conversations, presen
 - Extended an event-ingestion pipeline with Kafka-based processing and tenant-specific strategies.
 - Developed Python integrations for Google, Okta, ChatGPT, and Microsoft Fabric.
 - Worked on API debugging, testing, security remediation, Docker-based development, and production support.
+
+
+## 🎓 Education
+
+**Master of Computer Applications (MCA)**  
+Presidency University, Bengaluru
+
+**Bachelor of Computer Applications (BCA)**  
+G.T. Institute of Advanced Studies, Bengaluru
+
+## 🤝 Connect With Me
+
+- 💼 [LinkedIn](https://www.linkedin.com/in/spandangowdabc)
+- 🌐 [Portfolio](https://spandan-gowda-portfolio.vercel.app)
+- 📧 [Email](mailto:spandangowdabc@outlook.com)
+
+---
+
+💡 Interested in **Software Engineer, SDE, Backend Engineer, and Python Developer** opportunities.
