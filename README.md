@@ -29,3 +29,31 @@ Currently focused on:
 **AI Engineering:** RAG, LLM Integrations, MCP, Vector Search
 
 **Engineering & DevOps:** Docker, Git, GitHub Actions, Maven, Pytest, JUnit
+
+
+## 🚀 Featured Engineering Projects
+
+### 🛡️ AegisFlow AI — Enterprise RAG & AI Guardrail Platform
+**Python • FastAPI • Kafka • Redis • ClickHouse • Qdrant • Docker**
+
+Backend platform combining grounded RAG with an AI guardrail and telemetry pipeline. Implements sensitive-data redaction, prompt-risk analysis, vector retrieval, Kafka-based analytics events, and ClickHouse observability.
+
+➡️ [View AegisFlow AI](https://github.com/SpandanGowdaBC/aegisflow-ai)
+
+---
+
+### 🔐 LLM Gateway Guard — Secure LLM API Gateway
+**Java 21 • Spring Boot • JWT • Kafka • ClickHouse • Docker**
+
+LLM API gateway focused on security and multi-tenant observability. Implements PII redaction, prompt-injection risk scoring, configurable blocking thresholds, and usage/cost tracking, with an event-driven telemetry pipeline under development.
+
+➡️ [View LLM Gateway Guard](https://github.com/SpandanGowdaBC/llm-gateway-guard)
+
+---
+
+### ⚡ Kinetix Ingest — Event Ingestion Service
+**Java 21 • Spring Boot • Apache Kafka • ClickHouse • Docker**
+
+Event-driven ingestion service featuring Kafka consumers, tenant-specific processing strategies, thread-safe event buffering, and native ClickHouse batch writes. Includes automated tests and an in-memory micro-benchmark for the processing pipeline.
+
+➡️ [View Kinetix Ingest](https://github.com/SpandanGowdaBC/Kinetix-Ingest)
