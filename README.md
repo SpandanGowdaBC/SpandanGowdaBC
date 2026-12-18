@@ -33,57 +33,48 @@ Currently focused on:
 
 ## 🚀 Featured Engineering Projects
 
-### 🛡️ AegisFlow AI — Enterprise RAG & AI Guardrail Platform
+### 🛡️ AegisFlow AI — RAG Guardrail & Telemetry Platform
 **Python • FastAPI • Kafka • Redis • ClickHouse • Qdrant • Docker**
 
-Backend platform combining grounded RAG with an AI guardrail and telemetry pipeline. Implements sensitive-data redaction, prompt-risk analysis, vector retrieval, Kafka-based analytics events, and ClickHouse observability.
+Backend platform combining grounded retrieval with AI guardrails and an event-driven telemetry pipeline. Includes sensitive-data redaction, vector retrieval, Kafka telemetry, ClickHouse persistence, automated tests, and CI.
 
 ➡️ [View AegisFlow AI](https://github.com/SpandanGowdaBC/aegisflow-ai)
 
 ---
 
-### 🔐 LLM Gateway Guard — Secure LLM API Gateway
-**Java 21 • Spring Boot • JWT • Kafka • ClickHouse • Docker**
-
-LLM API gateway focused on security and multi-tenant observability. Implements PII redaction, prompt-injection risk scoring, configurable blocking thresholds, and usage/cost tracking, with an event-driven telemetry pipeline under development.
-
-➡️ [View LLM Gateway Guard](https://github.com/SpandanGowdaBC/llm-gateway-guard)
-
----
-
 ### ⚡ Kinetix Ingest — Event Ingestion Service
-**Java 21 • Spring Boot • Apache Kafka • ClickHouse • Docker**
+**Java • Spring Boot • Apache Kafka • ClickHouse • Docker**
 
-Event-driven ingestion service featuring Kafka consumers, tenant-specific processing strategies, thread-safe event buffering, and native ClickHouse batch writes. Includes automated tests and an in-memory micro-benchmark for the processing pipeline.
+Event-driven ingestion service with Kafka consumers, tenant-specific processing strategies, thread-safe buffering, native ClickHouse batch writes, automated tests, and CI.
 
 ➡️ [View Kinetix Ingest](https://github.com/SpandanGowdaBC/Kinetix-Ingest)
 
 ---
 
-### 🧠 SynapseMesh — Multi-Agent Orchestration & Graph Memory
-**Python • FastAPI • Neo4j • Redis • OpenAI**
+### 🧩 OpsFlow — Multi-Tenant Operations Platform
+**Node.js • Express • PostgreSQL • Prisma • Next.js • React**
 
-Backend system exploring autonomous multi-agent task orchestration with Planner, Executor, and Evaluator agents backed by Neo4j graph memory and Redis.
+Full-stack operations platform for leads, bookings, forms, inventory, and customer conversations. Includes tenant-scoped backend access, provider-aware communication state, Prisma/PostgreSQL persistence, and CI.
+
+➡️ [View OpsFlow](https://github.com/SpandanGowdaBC/opsflow-platform)
+
+---
+
+### 🧠 SynapseMesh — Agent Orchestration & Graph Memory
+**Python • FastAPI • Neo4j • Redis**
+
+Backend project exploring planner/executor/evaluator agent workflows with Neo4j-backed graph memory, API health checks, automated tests, and CI.
 
 ➡️ [View SynapseMesh](https://github.com/SpandanGowdaBC/synapsemesh)
 
 ---
 
-### 🔌 MCP Vector Search Server
-**Python • MCP • OpenAI Vector Stores • FastMCP**
+### 🔬 Cervical Cancer Detection — Deep Learning Classification
+**Python • TensorFlow/Keras • EfficientNet • Vision Transformer**
 
-MCP server exposing vector search and document retrieval capabilities through tools for searching, fetching, listing, uploading, and managing knowledge resources.
+MCA final project for seven-class cervical-cell image classification using the Herlev Pap smear dataset, comparing custom CNN, EfficientNet, and Vision Transformer approaches.
 
-➡️ [View MCP Server](https://github.com/SpandanGowdaBC/MCP_Server_ChatGpt)
-
----
-
-### 💬 Real-Time Chat Application
-**Python • Django • Django Channels • WebSockets • JavaScript**
-
-Real-time messaging application with public rooms, private conversations, presence tracking, typing indicators, read receipts, persistent message history, and media sharing.
-
-➡️ [View Real-Time Chat Application](https://github.com/SpandanGowdaBC/Real_Time_Chat_Application)
+➡️ [View Cervical Cancer Detection](https://github.com/SpandanGowdaBC/cervical-cancer-detection)
 
 
 ## 💼 Experience
